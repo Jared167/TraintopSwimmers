@@ -9,7 +9,18 @@
   <h1 class="title">Subway Surfers Clone</h1>
   <canvas id="gameCanvas" width="400" height="600"></canvas>
   <p id="score">Score: 0</p>
+  <p id="coins">Coins: 0</p>
   <button id="restartBtn" style="display:none;">Restart</button>
+  <button id="shopBtn" style="display:none;">Shop</button>
+
+  <!-- Shop Menu -->
+  <div id="shopMenu" class="shop hidden">
+    <h2>Character Shop</h2>
+    <p>Your Coins: <span id="shopCoins">0</span></p>
+    <div id="characters"></div>
+    <button id="closeShop">Close</button>
+  </div>
+
   <script src="script.js"></script>
 </body>
 </html>
